@@ -1,0 +1,13 @@
+Top, bottom, visible, moved 172 50 222 222
+Same-side pairs with identical anchors, outside anchors, below text spec
+(14, 8, 16)
+R85 (75.3462, 40.89653)
+R86 (75.3462, 40.89653)
+F1 (-5.588, 15.38001)
+RF2 (175.4064, 42.56001)
+(0, 0, 0)
+R85 (76.4712, 41.34864)
+R86 (76.4712, 40.03588)
+F1 (2.6023, 4.49946)
+RF2 (108.68763, 56.20251)
+Only anchors and dimensions. Check letter outlines in Altium.

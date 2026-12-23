@@ -1,0 +1,1 @@
+Adjust only the silkscreen text on both sides and any necessary designator leaders. Make the labels legible. Keep size and orientation consistent within groups. Use a minimum text height of 0.60 mm and stroke width of 0.10 mm. Preserve the meaning of connector, power and polarity markings.
